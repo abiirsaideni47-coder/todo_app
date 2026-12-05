@@ -1,0 +1,52 @@
+.container.large {
+  max-width: 600px;
+}
+
+.ajout {
+  flex-direction: row;
+  margin: 24px 0;
+}
+
+.ajout input {
+  flex: 1;
+}
+
+.liste {
+  list-style: none;
+  text-align: left;
+}
+
+.liste li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.btn-ok {
+  background: #38a169;
+}
+
+.btn-ok:hover {
+  background: #2f855a;
+}
+
+.btn-suppr {
+  background: #e53e3e;
+}
+
+.btn-suppr:hover {
+  background: #c53030;
+}

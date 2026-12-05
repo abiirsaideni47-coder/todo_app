@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App - Mes tâches</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container large">
+    <h1>Mes tâches</h1>
+
+    <form class="ajout">
+      <input type="text" placeholder="Nouvelle tâche..." required>
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <ul class="liste">
+      <li>
+        <span>Réviser le cours de PHP</span>
+        <div class="actions">
+          <button class="btn-ok">Terminer</button>
+          <button class="btn-suppr">Supprimer</button>
+        </div>
+      </li>
+      <li>
+        <span>Faire la conception de la base de données</span>
+        <div class="actions">
+          <button class="btn-ok">Terminer</button>
+          <button class="btn-suppr">Supprimer</button>
+        </div>
+      </li>
+    </ul>
+
+    <p class="lien"><a href="index.html">Se déconnecter</a></p>
+  </div>
+</body>
+</html>
